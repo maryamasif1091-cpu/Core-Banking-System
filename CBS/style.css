@@ -1,0 +1,75 @@
+/* Light Blue Professional Banking Theme */
+body {
+    background: linear-gradient(135deg, #f0f7ff, #e3f2fd);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #1e88e5, #42a5f5) !important;
+    box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3);
+}
+
+.navbar-brand, .nav-link {
+    color: white !important;
+    font-weight: 600;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(30, 136, 229, 0.15);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(30, 136, 229, 0.25);
+}
+
+.card-header {
+    background: linear-gradient(90deg, #1e88e5, #42a5f5);
+    color: white;
+    border-radius: 15px 15px 0 0 !important;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: #1e88e5;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 25px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #1565c0;
+}
+
+.btn-success { background: #00c853; border-radius: 10px; }
+.btn-info    { background: #00acc1; border-radius: 10px; }
+.btn-warning { background: #ff8f00; border-radius: 10px; }
+
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #bbdefb;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #1e88e5;
+    box-shadow: 0 0 0 0.2rem rgba(30, 136, 229, 0.25);
+}
+
+h1, h2, h3, h4 { color: #0d47a1; font-weight: 700; }
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.table thead {
+    background: #1e88e5;
+    color: white;
+}
